@@ -1,0 +1,197 @@
+nome,baixada,doenca,ano,casos,populacao,incidencia_100k
+Paracambi,1,chikungunya,2020,93,52683,176.5
+Queimados,1,chikungunya,2020,68,151335,44.9
+Japeri,1,chikungunya,2020,44,105548,41.7
+Rio de Janeiro,0,chikungunya,2020,1130,6747815,16.7
+Nova Iguaçu,1,chikungunya,2020,130,823302,15.8
+Guapimirim,1,chikungunya,2020,9,61388,14.7
+Belford Roxo,1,chikungunya,2020,59,513118,11.5
+São João de Meriti,1,chikungunya,2020,42,472906,8.9
+Mesquita,1,chikungunya,2020,15,176569,8.5
+Itaguaí,1,chikungunya,2020,6,134819,4.5
+Magé,1,chikungunya,2020,9,246433,3.7
+Duque de Caxias,1,chikungunya,2020,33,924624,3.6
+Nilópolis,1,chikungunya,2020,2,162693,1.2
+Seropédica,1,chikungunya,2020,0,83092,0.0
+Japeri,1,chikungunya,2021,67,105548,63.5
+Paracambi,1,chikungunya,2021,10,52683,19.0
+Nova Iguaçu,1,chikungunya,2021,32,823302,3.9
+Rio de Janeiro,0,chikungunya,2021,265,6747815,3.9
+Belford Roxo,1,chikungunya,2021,19,513118,3.7
+Queimados,1,chikungunya,2021,4,151335,2.6
+Mesquita,1,chikungunya,2021,4,176569,2.3
+Magé,1,chikungunya,2021,5,246433,2.0
+Duque de Caxias,1,chikungunya,2021,17,924624,1.8
+Itaguaí,1,chikungunya,2021,2,134819,1.5
+São João de Meriti,1,chikungunya,2021,5,472906,1.1
+Nilópolis,1,chikungunya,2021,1,162693,0.6
+Guapimirim,1,chikungunya,2021,0,61388,0.0
+Seropédica,1,chikungunya,2021,0,83092,0.0
+Japeri,1,chikungunya,2022,81,105548,76.7
+Rio de Janeiro,0,chikungunya,2022,599,6747815,8.9
+Mesquita,1,chikungunya,2022,13,176569,7.4
+Belford Roxo,1,chikungunya,2022,32,513118,6.2
+Nova Iguaçu,1,chikungunya,2022,46,823302,5.6
+Seropédica,1,chikungunya,2022,3,83092,3.6
+Itaguaí,1,chikungunya,2022,4,134819,3.0
+Magé,1,chikungunya,2022,6,246433,2.4
+Duque de Caxias,1,chikungunya,2022,17,924624,1.8
+Guapimirim,1,chikungunya,2022,1,61388,1.6
+Queimados,1,chikungunya,2022,1,151335,0.7
+Nilópolis,1,chikungunya,2022,1,162693,0.6
+Paracambi,1,chikungunya,2022,0,52683,0.0
+São João de Meriti,1,chikungunya,2022,0,472906,0.0
+Mesquita,1,chikungunya,2023,50,176569,28.3
+Rio de Janeiro,0,chikungunya,2023,1175,6747815,17.4
+Nova Iguaçu,1,chikungunya,2023,92,823302,11.2
+São João de Meriti,1,chikungunya,2023,46,472906,9.7
+Magé,1,chikungunya,2023,14,248208,5.6
+Duque de Caxias,1,chikungunya,2023,45,924624,4.9
+Japeri,1,chikungunya,2023,5,105548,4.7
+Paracambi,1,chikungunya,2023,2,52683,3.8
+Seropédica,1,chikungunya,2023,3,85359,3.5
+Guapimirim,1,chikungunya,2023,2,61388,3.3
+Belford Roxo,1,chikungunya,2023,14,513118,2.7
+Queimados,1,chikungunya,2023,4,151335,2.6
+Nilópolis,1,chikungunya,2023,1,162693,0.6
+Itaguaí,1,chikungunya,2023,0,134819,0.0
+Paracambi,1,chikungunya,2024,51,41146,123.9
+Mesquita,1,chikungunya,2024,51,168849,30.2
+Rio de Janeiro,0,chikungunya,2024,1398,6625849,21.1
+Nova Iguaçu,1,chikungunya,2024,159,819134,19.4
+Belford Roxo,1,chikungunya,2024,41,446731,9.2
+Duque de Caxias,1,chikungunya,2024,52,782799,6.6
+Magé,1,chikungunya,2024,16,248208,6.4
+Japeri,1,chikungunya,2024,6,96595,6.2
+São João de Meriti,1,chikungunya,2024,9,393773,2.3
+Queimados,1,chikungunya,2024,3,139194,2.2
+Seropédica,1,chikungunya,2024,1,85359,1.2
+Itaguaí,1,chikungunya,2024,1,132867,0.8
+Guapimirim,1,chikungunya,2024,0,50409,0.0
+Nilópolis,1,chikungunya,2024,0,150281,0.0
+Paracambi,1,chikungunya,2025,10,41146,24.3
+Nova Iguaçu,1,chikungunya,2025,75,819134,9.2
+Rio de Janeiro,0,chikungunya,2025,610,6625849,9.2
+Mesquita,1,chikungunya,2025,7,168849,4.1
+Guapimirim,1,chikungunya,2025,2,50409,4.0
+Duque de Caxias,1,chikungunya,2025,20,782799,2.6
+Magé,1,chikungunya,2025,3,248208,1.2
+São João de Meriti,1,chikungunya,2025,3,393773,0.8
+Nilópolis,1,chikungunya,2025,1,150281,0.7
+Belford Roxo,1,chikungunya,2025,0,446731,0.0
+Itaguaí,1,chikungunya,2025,0,132867,0.0
+Japeri,1,chikungunya,2025,0,96595,0.0
+Queimados,1,chikungunya,2025,0,139194,0.0
+Seropédica,1,chikungunya,2025,0,85359,0.0
+Rio de Janeiro,0,chikungunya,2026,5843,6625849,88.2
+Mesquita,1,chikungunya,2026,18,168849,10.7
+Nova Iguaçu,1,chikungunya,2026,47,819134,5.7
+Duque de Caxias,1,chikungunya,2026,34,782799,4.3
+Guapimirim,1,chikungunya,2026,2,50409,4.0
+Nilópolis,1,chikungunya,2026,3,150281,2.0
+Belford Roxo,1,chikungunya,2026,6,446731,1.3
+São João de Meriti,1,chikungunya,2026,4,393773,1.0
+Magé,1,chikungunya,2026,1,248208,0.4
+Itaguaí,1,chikungunya,2026,0,132867,0.0
+Japeri,1,chikungunya,2026,0,96595,0.0
+Paracambi,1,chikungunya,2026,0,41146,0.0
+Queimados,1,chikungunya,2026,0,139194,0.0
+Seropédica,1,chikungunya,2026,0,85359,0.0
+Belford Roxo,1,dengue,2020,263,513118,51.3
+Japeri,1,dengue,2020,44,105548,41.7
+São João de Meriti,1,dengue,2020,114,472906,24.1
+Nova Iguaçu,1,dengue,2020,194,823302,23.6
+Rio de Janeiro,0,dengue,2020,1504,6747815,22.3
+Mesquita,1,dengue,2020,36,176569,20.4
+Paracambi,1,dengue,2020,10,52683,19.0
+Magé,1,dengue,2020,38,246433,15.4
+Itaguaí,1,dengue,2020,14,134819,10.4
+Duque de Caxias,1,dengue,2020,70,924624,7.6
+Nilópolis,1,dengue,2020,8,162693,4.9
+Queimados,1,dengue,2020,7,151335,4.6
+Guapimirim,1,dengue,2020,2,61388,3.3
+Seropédica,1,dengue,2020,0,83092,0.0
+Japeri,1,dengue,2021,65,105548,61.6
+Paracambi,1,dengue,2021,20,52683,38.0
+Nova Iguaçu,1,dengue,2021,190,823302,23.1
+Belford Roxo,1,dengue,2021,94,513118,18.3
+Rio de Janeiro,0,dengue,2021,1092,6747815,16.2
+Itaguaí,1,dengue,2021,18,134819,13.4
+Duque de Caxias,1,dengue,2021,100,924624,10.8
+Queimados,1,dengue,2021,14,151335,9.3
+Seropédica,1,dengue,2021,6,83092,7.2
+Magé,1,dengue,2021,16,246433,6.5
+Nilópolis,1,dengue,2021,9,162693,5.5
+São João de Meriti,1,dengue,2021,21,472906,4.4
+Mesquita,1,dengue,2021,4,176569,2.3
+Guapimirim,1,dengue,2021,1,61388,1.6
+Itaguaí,1,dengue,2022,709,134819,525.9
+Seropédica,1,dengue,2022,158,83092,190.2
+Rio de Janeiro,0,dengue,2022,8053,6747815,119.3
+Belford Roxo,1,dengue,2022,589,513118,114.8
+Japeri,1,dengue,2022,85,105548,80.5
+Duque de Caxias,1,dengue,2022,716,924624,77.4
+Paracambi,1,dengue,2022,24,52683,45.6
+Magé,1,dengue,2022,103,246433,41.8
+Guapimirim,1,dengue,2022,25,61388,40.7
+São João de Meriti,1,dengue,2022,181,472906,38.3
+Nova Iguaçu,1,dengue,2022,155,823302,18.8
+Mesquita,1,dengue,2022,26,176569,14.7
+Nilópolis,1,dengue,2022,12,162693,7.4
+Queimados,1,dengue,2022,8,151335,5.3
+Rio de Janeiro,0,dengue,2023,45722,6747815,677.6
+Guapimirim,1,dengue,2023,317,61388,516.4
+Paracambi,1,dengue,2023,235,52683,446.1
+Itaguaí,1,dengue,2023,490,134819,363.5
+Duque de Caxias,1,dengue,2023,2368,924624,256.1
+Nova Iguaçu,1,dengue,2023,2079,823302,252.5
+Belford Roxo,1,dengue,2023,1152,513118,224.5
+Magé,1,dengue,2023,475,248208,191.4
+São João de Meriti,1,dengue,2023,811,472906,171.5
+Mesquita,1,dengue,2023,177,176569,100.2
+Queimados,1,dengue,2023,125,151335,82.6
+Seropédica,1,dengue,2023,68,85359,79.7
+Japeri,1,dengue,2023,39,105548,37.0
+Nilópolis,1,dengue,2023,45,162693,27.7
+Rio de Janeiro,0,dengue,2024,141854,6625849,2140.9
+Paracambi,1,dengue,2024,755,41146,1834.9
+Magé,1,dengue,2024,3699,248208,1490.3
+Guapimirim,1,dengue,2024,596,50409,1182.3
+Nova Iguaçu,1,dengue,2024,9135,819134,1115.2
+Duque de Caxias,1,dengue,2024,8550,782799,1092.2
+São João de Meriti,1,dengue,2024,4230,393773,1074.2
+Queimados,1,dengue,2024,1187,139194,852.8
+Mesquita,1,dengue,2024,769,168849,455.4
+Japeri,1,dengue,2024,425,96595,440.0
+Itaguaí,1,dengue,2024,539,132867,405.7
+Belford Roxo,1,dengue,2024,1788,446731,400.2
+Seropédica,1,dengue,2024,234,85359,274.1
+Nilópolis,1,dengue,2024,85,150281,56.6
+Paracambi,1,dengue,2025,1153,41146,2802.2
+Guapimirim,1,dengue,2025,732,50409,1452.1
+Magé,1,dengue,2025,2216,248208,892.8
+Rio de Janeiro,0,dengue,2025,31140,6625849,470.0
+Nova Iguaçu,1,dengue,2025,2918,819134,356.2
+Belford Roxo,1,dengue,2025,853,446731,190.9
+São João de Meriti,1,dengue,2025,698,393773,177.3
+Duque de Caxias,1,dengue,2025,1338,782799,170.9
+Nilópolis,1,dengue,2025,240,150281,159.7
+Queimados,1,dengue,2025,152,139194,109.2
+Japeri,1,dengue,2025,84,96595,87.0
+Mesquita,1,dengue,2025,76,168849,45.0
+Seropédica,1,dengue,2025,26,85359,30.5
+Itaguaí,1,dengue,2025,18,132867,13.5
+Guapimirim,1,dengue,2026,411,50409,815.3
+Rio de Janeiro,0,dengue,2026,19324,6625849,291.6
+Paracambi,1,dengue,2026,106,41146,257.6
+Nilópolis,1,dengue,2026,234,150281,155.7
+Nova Iguaçu,1,dengue,2026,918,819134,112.1
+Magé,1,dengue,2026,259,248208,104.3
+São João de Meriti,1,dengue,2026,305,393773,77.5
+Belford Roxo,1,dengue,2026,297,446731,66.5
+Duque de Caxias,1,dengue,2026,417,782799,53.3
+Mesquita,1,dengue,2026,48,168849,28.4
+Itaguaí,1,dengue,2026,37,132867,27.8
+Japeri,1,dengue,2026,24,96595,24.8
+Queimados,1,dengue,2026,24,139194,17.2
+Seropédica,1,dengue,2026,1,85359,1.2

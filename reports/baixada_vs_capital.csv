@@ -1,0 +1,29 @@
+recorte,doenca,ano,casos,populacao,incidencia_100k
+Baixada Fluminense,chikungunya,2020,510,3908510,13.0
+Rio de Janeiro,chikungunya,2020,1130,6747815,16.7
+Baixada Fluminense,chikungunya,2021,166,3908510,4.2
+Rio de Janeiro,chikungunya,2021,265,6747815,3.9
+Baixada Fluminense,chikungunya,2022,205,3908510,5.2
+Rio de Janeiro,chikungunya,2022,599,6747815,8.9
+Baixada Fluminense,chikungunya,2023,278,3912552,7.1
+Rio de Janeiro,chikungunya,2023,1175,6747815,17.4
+Baixada Fluminense,chikungunya,2024,390,3555345,11.0
+Rio de Janeiro,chikungunya,2024,1398,6625849,21.1
+Baixada Fluminense,chikungunya,2025,121,3555345,3.4
+Rio de Janeiro,chikungunya,2025,610,6625849,9.2
+Baixada Fluminense,chikungunya,2026,115,3555345,3.2
+Rio de Janeiro,chikungunya,2026,5843,6625849,88.2
+Baixada Fluminense,dengue,2020,800,3908510,20.5
+Rio de Janeiro,dengue,2020,1504,6747815,22.3
+Baixada Fluminense,dengue,2021,558,3908510,14.3
+Rio de Janeiro,dengue,2021,1092,6747815,16.2
+Baixada Fluminense,dengue,2022,2791,3908510,71.4
+Rio de Janeiro,dengue,2022,8053,6747815,119.3
+Baixada Fluminense,dengue,2023,8381,3912552,214.2
+Rio de Janeiro,dengue,2023,45722,6747815,677.6
+Baixada Fluminense,dengue,2024,31992,3555345,899.8
+Rio de Janeiro,dengue,2024,141854,6625849,2140.9
+Baixada Fluminense,dengue,2025,10504,3555345,295.4
+Rio de Janeiro,dengue,2025,31140,6625849,470.0
+Baixada Fluminense,dengue,2026,3081,3555345,86.7
+Rio de Janeiro,dengue,2026,19324,6625849,291.6

@@ -1,0 +1,197 @@
+nome,doenca,ano,semanas_verde,semanas_amarelo,semanas_laranja,semanas_vermelho,semanas
+Belford Roxo,chikungunya,2020,44,9,0,0,53
+Belford Roxo,chikungunya,2021,52,0,0,0,52
+Belford Roxo,chikungunya,2022,49,3,0,0,52
+Belford Roxo,chikungunya,2023,51,1,0,0,52
+Belford Roxo,chikungunya,2024,42,10,0,0,52
+Belford Roxo,chikungunya,2025,53,0,0,0,53
+Belford Roxo,chikungunya,2026,50,0,0,0,50
+Duque de Caxias,chikungunya,2020,46,7,0,0,53
+Duque de Caxias,chikungunya,2021,52,0,0,0,52
+Duque de Caxias,chikungunya,2022,52,0,0,0,52
+Duque de Caxias,chikungunya,2023,47,5,0,0,52
+Duque de Caxias,chikungunya,2024,47,5,0,0,52
+Duque de Caxias,chikungunya,2025,48,5,0,0,53
+Duque de Caxias,chikungunya,2026,50,0,0,0,50
+Guapimirim,chikungunya,2020,53,0,0,0,53
+Guapimirim,chikungunya,2021,52,0,0,0,52
+Guapimirim,chikungunya,2022,52,0,0,0,52
+Guapimirim,chikungunya,2023,52,0,0,0,52
+Guapimirim,chikungunya,2024,52,0,0,0,52
+Guapimirim,chikungunya,2025,53,0,0,0,53
+Guapimirim,chikungunya,2026,50,0,0,0,50
+Itaguaí,chikungunya,2020,52,1,0,0,53
+Itaguaí,chikungunya,2021,52,0,0,0,52
+Itaguaí,chikungunya,2022,52,0,0,0,52
+Itaguaí,chikungunya,2023,52,0,0,0,52
+Itaguaí,chikungunya,2024,52,0,0,0,52
+Itaguaí,chikungunya,2025,53,0,0,0,53
+Itaguaí,chikungunya,2026,50,0,0,0,50
+Japeri,chikungunya,2020,52,1,0,0,53
+Japeri,chikungunya,2021,52,0,0,0,52
+Japeri,chikungunya,2022,49,0,3,0,52
+Japeri,chikungunya,2023,52,0,0,0,52
+Japeri,chikungunya,2024,52,0,0,0,52
+Japeri,chikungunya,2025,53,0,0,0,53
+Japeri,chikungunya,2026,50,0,0,0,50
+Magé,chikungunya,2020,52,1,0,0,53
+Magé,chikungunya,2021,52,0,0,0,52
+Magé,chikungunya,2022,52,0,0,0,52
+Magé,chikungunya,2023,49,3,0,0,52
+Magé,chikungunya,2024,51,1,0,0,52
+Magé,chikungunya,2025,53,0,0,0,53
+Magé,chikungunya,2026,50,0,0,0,50
+Mesquita,chikungunya,2020,53,0,0,0,53
+Mesquita,chikungunya,2021,52,0,0,0,52
+Mesquita,chikungunya,2022,52,0,0,0,52
+Mesquita,chikungunya,2023,52,0,0,0,52
+Mesquita,chikungunya,2024,42,10,0,0,52
+Mesquita,chikungunya,2025,53,0,0,0,53
+Mesquita,chikungunya,2026,50,0,0,0,50
+Nilópolis,chikungunya,2020,53,0,0,0,53
+Nilópolis,chikungunya,2021,52,0,0,0,52
+Nilópolis,chikungunya,2022,52,0,0,0,52
+Nilópolis,chikungunya,2023,52,0,0,0,52
+Nilópolis,chikungunya,2024,52,0,0,0,52
+Nilópolis,chikungunya,2025,53,0,0,0,53
+Nilópolis,chikungunya,2026,50,0,0,0,50
+Nova Iguaçu,chikungunya,2020,41,12,0,0,53
+Nova Iguaçu,chikungunya,2021,51,1,0,0,52
+Nova Iguaçu,chikungunya,2022,52,0,0,0,52
+Nova Iguaçu,chikungunya,2023,39,13,0,0,52
+Nova Iguaçu,chikungunya,2024,43,9,0,0,52
+Nova Iguaçu,chikungunya,2025,46,7,0,0,53
+Nova Iguaçu,chikungunya,2026,49,1,0,0,50
+Paracambi,chikungunya,2020,50,3,0,0,53
+Paracambi,chikungunya,2021,52,0,0,0,52
+Paracambi,chikungunya,2022,52,0,0,0,52
+Paracambi,chikungunya,2023,52,0,0,0,52
+Paracambi,chikungunya,2024,52,0,0,0,52
+Paracambi,chikungunya,2025,53,0,0,0,53
+Paracambi,chikungunya,2026,50,0,0,0,50
+Queimados,chikungunya,2020,44,9,0,0,53
+Queimados,chikungunya,2021,52,0,0,0,52
+Queimados,chikungunya,2022,52,0,0,0,52
+Queimados,chikungunya,2023,52,0,0,0,52
+Queimados,chikungunya,2024,52,0,0,0,52
+Queimados,chikungunya,2025,53,0,0,0,53
+Queimados,chikungunya,2026,50,0,0,0,50
+Rio de Janeiro,chikungunya,2020,38,15,0,0,53
+Rio de Janeiro,chikungunya,2021,38,14,0,0,52
+Rio de Janeiro,chikungunya,2022,39,13,0,0,52
+Rio de Janeiro,chikungunya,2023,29,23,0,0,52
+Rio de Janeiro,chikungunya,2024,32,20,0,0,52
+Rio de Janeiro,chikungunya,2025,36,17,0,0,53
+Rio de Janeiro,chikungunya,2026,26,9,14,1,50
+Seropédica,chikungunya,2020,53,0,0,0,53
+Seropédica,chikungunya,2021,52,0,0,0,52
+Seropédica,chikungunya,2022,52,0,0,0,52
+Seropédica,chikungunya,2023,52,0,0,0,52
+Seropédica,chikungunya,2024,52,0,0,0,52
+Seropédica,chikungunya,2025,53,0,0,0,53
+Seropédica,chikungunya,2026,50,0,0,0,50
+São João de Meriti,chikungunya,2020,46,7,0,0,53
+São João de Meriti,chikungunya,2021,52,0,0,0,52
+São João de Meriti,chikungunya,2022,52,0,0,0,52
+São João de Meriti,chikungunya,2023,49,3,0,0,52
+São João de Meriti,chikungunya,2024,52,0,0,0,52
+São João de Meriti,chikungunya,2025,53,0,0,0,53
+São João de Meriti,chikungunya,2026,50,0,0,0,50
+Belford Roxo,dengue,2020,41,11,1,0,53
+Belford Roxo,dengue,2021,49,3,0,0,52
+Belford Roxo,dengue,2022,35,10,0,7,52
+Belford Roxo,dengue,2023,18,12,0,22,52
+Belford Roxo,dengue,2024,13,2,2,35,52
+Belford Roxo,dengue,2025,29,17,0,7,53
+Belford Roxo,dengue,2026,35,13,2,0,50
+Duque de Caxias,dengue,2020,43,10,0,0,53
+Duque de Caxias,dengue,2021,47,5,0,0,52
+Duque de Caxias,dengue,2022,42,10,0,0,52
+Duque de Caxias,dengue,2023,19,10,0,23,52
+Duque de Caxias,dengue,2024,17,2,0,33,52
+Duque de Caxias,dengue,2025,33,12,5,3,53
+Duque de Caxias,dengue,2026,42,5,3,0,50
+Guapimirim,dengue,2020,53,0,0,0,53
+Guapimirim,dengue,2021,52,0,0,0,52
+Guapimirim,dengue,2022,50,2,0,0,52
+Guapimirim,dengue,2023,39,7,0,6,52
+Guapimirim,dengue,2024,31,0,0,21,52
+Guapimirim,dengue,2025,43,0,2,8,53
+Guapimirim,dengue,2026,48,0,2,0,50
+Itaguaí,dengue,2020,52,1,0,0,53
+Itaguaí,dengue,2021,52,0,0,0,52
+Itaguaí,dengue,2022,35,4,2,11,52
+Itaguaí,dengue,2023,30,15,2,5,52
+Itaguaí,dengue,2024,39,1,0,12,52
+Itaguaí,dengue,2025,52,1,0,0,53
+Itaguaí,dengue,2026,50,0,0,0,50
+Japeri,dengue,2020,51,2,0,0,53
+Japeri,dengue,2021,52,0,0,0,52
+Japeri,dengue,2022,49,0,3,0,52
+Japeri,dengue,2023,50,2,0,0,52
+Japeri,dengue,2024,37,3,3,9,52
+Japeri,dengue,2025,44,9,0,0,53
+Japeri,dengue,2026,50,0,0,0,50
+Magé,dengue,2020,49,4,0,0,53
+Magé,dengue,2021,52,0,0,0,52
+Magé,dengue,2022,52,0,0,0,52
+Magé,dengue,2023,29,18,0,5,52
+Magé,dengue,2024,28,4,2,18,52
+Magé,dengue,2025,32,4,2,15,53
+Magé,dengue,2026,48,2,0,0,50
+Mesquita,dengue,2020,53,0,0,0,53
+Mesquita,dengue,2021,52,0,0,0,52
+Mesquita,dengue,2022,52,0,0,0,52
+Mesquita,dengue,2023,46,6,0,0,52
+Mesquita,dengue,2024,39,6,2,5,52
+Mesquita,dengue,2025,41,12,0,0,53
+Mesquita,dengue,2026,50,0,0,0,50
+Nilópolis,dengue,2020,52,1,0,0,53
+Nilópolis,dengue,2021,52,0,0,0,52
+Nilópolis,dengue,2022,51,1,0,0,52
+Nilópolis,dengue,2023,46,6,0,0,52
+Nilópolis,dengue,2024,41,11,0,0,52
+Nilópolis,dengue,2025,40,8,1,4,53
+Nilópolis,dengue,2026,40,10,0,0,50
+Nova Iguaçu,dengue,2020,40,13,0,0,53
+Nova Iguaçu,dengue,2021,41,11,0,0,52
+Nova Iguaçu,dengue,2022,50,2,0,0,52
+Nova Iguaçu,dengue,2023,15,9,2,26,52
+Nova Iguaçu,dengue,2024,3,0,0,49,52
+Nova Iguaçu,dengue,2025,28,6,3,16,53
+Nova Iguaçu,dengue,2026,45,5,0,0,50
+Paracambi,dengue,2020,53,0,0,0,53
+Paracambi,dengue,2021,52,0,0,0,52
+Paracambi,dengue,2022,52,0,0,0,52
+Paracambi,dengue,2023,40,5,0,7,52
+Paracambi,dengue,2024,37,0,0,15,52
+Paracambi,dengue,2025,38,0,0,15,53
+Paracambi,dengue,2026,48,0,2,0,50
+Queimados,dengue,2020,53,0,0,0,53
+Queimados,dengue,2021,52,0,0,0,52
+Queimados,dengue,2022,52,0,0,0,52
+Queimados,dengue,2023,44,4,2,2,52
+Queimados,dengue,2024,33,1,0,18,52
+Queimados,dengue,2025,42,7,0,4,53
+Queimados,dengue,2026,46,4,0,0,50
+Rio de Janeiro,dengue,2020,38,15,0,0,53
+Rio de Janeiro,dengue,2021,37,15,0,0,52
+Rio de Janeiro,dengue,2022,33,12,7,0,52
+Rio de Janeiro,dengue,2023,13,5,9,25,52
+Rio de Janeiro,dengue,2024,24,4,0,24,52
+Rio de Janeiro,dengue,2025,33,7,9,4,53
+Rio de Janeiro,dengue,2026,31,9,10,0,50
+Seropédica,dengue,2020,53,0,0,0,53
+Seropédica,dengue,2021,52,0,0,0,52
+Seropédica,dengue,2022,49,0,2,1,52
+Seropédica,dengue,2023,45,7,0,0,52
+Seropédica,dengue,2024,40,5,3,4,52
+Seropédica,dengue,2025,52,1,0,0,53
+Seropédica,dengue,2026,50,0,0,0,50
+São João de Meriti,dengue,2020,48,5,0,0,53
+São João de Meriti,dengue,2021,52,0,0,0,52
+São João de Meriti,dengue,2022,41,9,2,0,52
+São João de Meriti,dengue,2023,19,23,0,10,52
+São João de Meriti,dengue,2024,21,4,0,27,52
+São João de Meriti,dengue,2025,34,17,0,2,53
+São João de Meriti,dengue,2026,36,14,0,0,50

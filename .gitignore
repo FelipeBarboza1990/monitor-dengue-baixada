@@ -1,0 +1,11 @@
+# Ambiente virtual e cache do Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Banco gerado pelo pipeline (python -m src.pipeline)
+data/*.db
+
+# Segredos (o projeto não usa, mas por garantia)
+.env

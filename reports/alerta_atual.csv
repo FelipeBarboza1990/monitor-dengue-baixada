@@ -1,0 +1,29 @@
+nome,doenca,se,data_inicio,casos,casos_est,nivel,rt
+Belford Roxo,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Duque de Caxias,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Guapimirim,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Itaguaí,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Japeri,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Magé,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Mesquita,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Nilópolis,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Nova Iguaçu,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Paracambi,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Queimados,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Rio de Janeiro,chikungunya,202650,2026-12-13,118,454.0,4,1.3311892
+Seropédica,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+São João de Meriti,chikungunya,202650,2026-12-13,0,0.0,1,0.0
+Belford Roxo,dengue,202650,2026-12-13,0,14.0,2,1.1926802
+Duque de Caxias,dengue,202650,2026-12-13,0,47.0,1,1.5261215
+Guapimirim,dengue,202650,2026-12-13,0,7.0,1,0.9348731
+Itaguaí,dengue,202650,2026-12-13,0,0.0,1,0.0
+Japeri,dengue,202650,2026-12-13,0,0.0,1,0.0
+Magé,dengue,202650,2026-12-13,0,0.0,1,0.0
+Mesquita,dengue,202650,2026-12-13,0,0.0,1,0.0
+Nilópolis,dengue,202650,2026-12-13,1,5.0,2,1.047283
+Nova Iguaçu,dengue,202650,2026-12-13,0,15.0,1,0.8552735
+Paracambi,dengue,202650,2026-12-13,0,0.0,1,0.0
+Queimados,dengue,202650,2026-12-13,0,0.0,1,0.0
+Rio de Janeiro,dengue,202650,2026-12-13,215,546.0,2,1.1059282
+Seropédica,dengue,202650,2026-12-13,0,0.0,1,0.0
+São João de Meriti,dengue,202650,2026-12-13,3,14.0,2,1.1810391

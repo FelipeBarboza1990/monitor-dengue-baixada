@@ -1,0 +1,21 @@
+[project]
+name = "monitor-dengue-baixada"
+version = "1.0.0"
+description = "Monitor de dengue e chikungunya na Baixada Fluminense e no Rio com dados da API do InfoDengue: coleta incremental em SQLite, análises em SQL e painel Streamlit."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib==3.11.2",
+    "pandas==3.1.2",
+    "requests==2.34.2",
+    "streamlit==1.69.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -1,0 +1,29 @@
+nome,baixada,doenca,casos,incidencia_100k_periodo,posicao
+Paracambi,1,chikungunya,166,347.7,1
+Japeri,1,chikungunya,203,199.6,2
+Rio de Janeiro,0,chikungunya,11020,164.6,3
+Mesquita,1,chikungunya,158,91.2,4
+Nova Iguaçu,1,chikungunya,581,70.7,5
+Queimados,1,chikungunya,80,54.7,6
+Belford Roxo,1,chikungunya,171,35.3,7
+Guapimirim,1,chikungunya,16,28.2,8
+Duque de Caxias,1,chikungunya,218,25.2,9
+São João de Meriti,1,chikungunya,109,24.8,10
+Magé,1,chikungunya,54,21.8,11
+Itaguaí,1,chikungunya,13,9.7,12
+Seropédica,1,chikungunya,7,8.3,13
+Nilópolis,1,chikungunya,9,5.7,14
+Paracambi,1,dengue,2303,4824.2,1
+Rio de Janeiro,0,dengue,248689,3714.2,2
+Guapimirim,1,dengue,2084,3676.6,3
+Magé,1,dengue,6806,2750.5,4
+Nova Iguaçu,1,dengue,15589,1897.6,5
+Duque de Caxias,1,dengue,13559,1569.6,6
+São João de Meriti,1,dengue,6360,1448.8,7
+Itaguaí,1,dengue,1825,1362.1,8
+Belford Roxo,1,dengue,5036,1039.1,9
+Queimados,1,dengue,1517,1038.1,10
+Japeri,1,dengue,766,753.1,11
+Mesquita,1,dengue,1136,655.7,12
+Seropédica,1,dengue,493,584.2,13
+Nilópolis,1,dengue,633,402.2,14
