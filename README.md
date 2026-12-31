@@ -1,5 +1,7 @@
 # Monitor de Dengue na Baixada Fluminense
 
+[![Testes](https://github.com/FelipeBarboza1990/monitor-dengue-baixada/actions/workflows/tests.yml/badge.svg)](https://github.com/FelipeBarboza1990/monitor-dengue-baixada/actions/workflows/tests.yml)
+
 Pipeline que consulta a API pública do InfoDengue, guarda em SQLite as semanas epidemiológicas de dengue e chikungunya dos 13 municípios da Baixada Fluminense e da capital (2020 até a última semana publicada), calcula incidência, piores semanas, ranking, histórico de alertas e sazonalidade, e mostra tudo em um painel Streamlit local.
 
 **Problema.** O InfoDengue publica, por município e por semana, casos notificados, casos estimados e um nível de alerta. Mas a consulta é feita um município e uma doença por vez, e as semanas mais recentes mudam a cada atualização porque notificações chegam atrasadas. Para comparar Nova Iguaçu com os vizinhos e com a capital ao longo de vários anos, é preciso juntar 28 séries (14 municípios x 2 doenças), manter o histórico atualizado sem baixar tudo de novo e calcular taxas por habitante.
